@@ -1,0 +1,20 @@
+{
+  "name": "progressbar33",
+  "package": "progressbar33",
+  "version": "1.0.0",
+  "title": "مكتبة progressbar33 — مكتبة progressbar للغة APL للغة APL",
+  "description": "مكتبة progressbar للغة APL. كلمات عربية للغة APL تلف حزمة progressbar.",
+  "entry": "progressbar33_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "progressbar33"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "progressbar33"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-progressbar33"
+}
